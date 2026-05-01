@@ -33,8 +33,8 @@ Not yet published. Coming with 0.1.0.
 ## Build from source
 
 ```bash
-git clone git@github.com:shreyasjp/android-ble-suite.git
-cd android-ble-suite
+git clone git@github.com:shreyasjp/kotlin-ble-suite.git
+cd kotlin-ble-suite
 ./gradlew build
 ./gradlew test
 ```

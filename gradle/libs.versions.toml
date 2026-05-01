@@ -5,7 +5,6 @@ kotlin-ble-suite = "0.1.0-SNAPSHOT"
 
 # Kotlin
 agp = "9.2.0"
-ksp = "2.1.0-1.0.29"
 
 # Core
 coroutines = "1.10.2"
