@@ -1,0 +1,17 @@
+# <type>(<scope>): <subject>
+
+# Body (optional). Explain what and why, not how. Wrap at 72.
+
+# Refs #<issue> | Closes #<issue> | BREAKING CHANGE: <desc>
+
+# ----- Reference (delete when done) -----
+# Types: feat, fix, docs, style, refactor, test, chore, perf, build, ci
+# Scope: gatt-client, engine, core, app, repo (optional)
+# Subject: imperative mood ("add" not "added"), no period, max 72 chars
+#
+# Examples:
+#   feat(gatt-client): add command queue with mutex serialization
+#   fix(core): handle null UUID in characteristic match
+#   test(engine): cover request/response correlation under timeout
+#   docs(readme): add roadmap section
+#   chore: bump kotlin to 2.1.20
