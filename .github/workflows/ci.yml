@@ -41,8 +41,11 @@ jobs:
       - name: Run ktlint
         run: ./gradlew ktlintCheck
 
-      - name: Build all modules
-        run: ./gradlew build
-
       - name: Run unit tests
         run: ./gradlew test
+
+      - name: Verify coverage
+        run: ./gradlew koverVerify
+
+      - name: Build all modules
+        run: ./gradlew build
