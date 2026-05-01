@@ -22,7 +22,7 @@ annotation = "1.10.0"
 mockk = "1.14.9"
 turbine = "1.2.1"
 junitJupiter = "6.0.3"
-junit-platform = "1.11.4"
+junit-platform = "6.0.3"
 
 # Tooling
 ktlint = "14.2.0"
