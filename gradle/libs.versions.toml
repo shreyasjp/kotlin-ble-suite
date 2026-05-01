@@ -26,6 +26,7 @@ junit-platform = "6.0.3"
 
 # Tooling
 ktlint = "14.2.0"
+kover = "0.9.8"
 
 [libraries]
 # Coroutines
@@ -51,4 +52,5 @@ turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlint" }
+kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kover" }
 
