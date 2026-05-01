@@ -1,5 +1,7 @@
 # kotlin-ble-suite
 
+![CI](https://github.com/shreyasjp/kotlin-ble-suite/actions/workflows/ci.yml/badge.svg)
+
 Kotlin BLE library for Android — serialized GATT client with suspend APIs.
 
 > Pre-1.0. APIs are unstable. No releases yet.
