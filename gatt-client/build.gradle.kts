@@ -15,7 +15,6 @@ android {
 
     defaultConfig {
         minSdk = 23
-        consumerProguardFiles("consumer-rules.pro")
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
