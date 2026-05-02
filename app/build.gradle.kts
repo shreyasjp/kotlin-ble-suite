@@ -55,6 +55,7 @@ dependencies {
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.lifecycle.runtime)
     implementation(libs.coroutines.android)
+    implementation(libs.timber)
 
     testImplementation(libs.mockk)
     testImplementation(libs.coroutines.test)

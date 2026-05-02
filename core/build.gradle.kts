@@ -29,6 +29,7 @@ tasks.withType<Test>().configureEach {
 dependencies {
     implementation(libs.coroutines.core)
     implementation(libs.androidx.annotation)
+    implementation(libs.timber)
 
     testImplementation(libs.mockk)
     testImplementation(libs.coroutines.test)

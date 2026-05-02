@@ -31,6 +31,7 @@ dependencies {
     implementation(project(":gatt-client"))
     implementation(libs.coroutines.android)
     implementation(libs.androidx.annotation)
+    implementation(libs.timber)
 
     testImplementation(libs.mockk)
     testImplementation(libs.coroutines.test)

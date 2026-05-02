@@ -30,6 +30,7 @@ dependencies {
     implementation(project(":core"))
     implementation(libs.coroutines.android)
     implementation(libs.androidx.annotation)
+    implementation(libs.timber)
 
     testImplementation(libs.mockk)
     testImplementation(libs.coroutines.test)
