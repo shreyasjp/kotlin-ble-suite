@@ -1,0 +1,16 @@
+package io.github.shreyasjp.blesuite.io.github.shreyasjp.blesuite.gatt.model.enums
+
+enum class GattDeviceStatus {
+    DISCONNECTED,
+    DISCONNECTING,
+    CONNECTING,
+    CONNECTED,
+    DISCOVERING_SERVICES,
+    SERVICES_DISCOVERED,
+    NEGOTIATING_MTU,
+    CHARACTERISTIC_WRITE_IN_PROGRESS,
+    CHARACTERISTIC_READ_IN_PROGRESS,
+    DESCRIPTOR_WRITE_IN_PROGRESS,
+    DESCRIPTOR_READ_IN_PROGRESS,
+    READING_DEVICE_RSSI
+}
